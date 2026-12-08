@@ -1,0 +1,1230 @@
+{
+ "assumptions": {
+  "servo_g": 55.0,
+  "horn_g": 3.0,
+  "b608_g": 12.0,
+  "b623_g": 1.0,
+  "b6807_g": 24.0,
+  "bolt_m8_g": 16.0,
+  "pcb_g": 35.0,
+  "screws_per_link_g": 4.0,
+  "cable_g_per_m": 25.0,
+  "stall_Nm": 0.98,
+  "use_frac": 0.5,
+  "static_sf": 1.3,
+  "gear_eff": 0.9,
+  "cube_g": 6.0
+ },
+ "allowed_static_torque_Nm": {
+  "J2": 0.678,
+  "J3": 0.377,
+  "J4": 0.377
+ },
+ "link_mass_g": {
+  "base": 229.5,
+  "turret": 150.9,
+  "PIN": 3.3,
+  "U": 101.7,
+  "F": 188.2,
+  "W": 93.7,
+  "G": 78.6,
+  "FA": 7.3,
+  "FB": 4.3
+ },
+ "kinematics": {
+  "H0": 110.0,
+  "L2": 100.0,
+  "L3": 100.0,
+  "L4": 116.6
+ },
+ "lumped": {
+  "U": {
+   "mass_g": 101.7,
+   "x_mm": 36.3,
+   "z_mm": 1.9,
+   "y_mm": -2.1
+  },
+  "F": {
+   "mass_g": 188.2,
+   "x_mm": 50.0,
+   "z_mm": -0.4,
+   "y_mm": -1.1
+  },
+  "W": {
+   "mass_g": 93.7,
+   "x_mm": 32.6,
+   "z_mm": 8.0,
+   "y_mm": 0.8
+  },
+  "G": {
+   "mass_g": 90.2,
+   "x_mm": 82.7,
+   "z_mm": -0.1,
+   "y_mm": -20.8
+  }
+ },
+ "payload_map_down": [
+  {
+   "r": 90,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    74.6,
+    -125.2,
+    -39.4
+   ],
+   "capacity_g": 317.0,
+   "torque_empty_Nm": {
+    "J2": 0.284,
+    "J3": 0.18,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 95,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    72.4,
+    -122.0,
+    -40.3
+   ],
+   "capacity_g": 305.0,
+   "torque_empty_Nm": {
+    "J2": 0.303,
+    "J3": 0.183,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 100,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    70.2,
+    -118.8,
+    -41.4
+   ],
+   "capacity_g": 292.0,
+   "torque_empty_Nm": {
+    "J2": 0.321,
+    "J3": 0.187,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 105,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    68.1,
+    -115.5,
+    -42.6
+   ],
+   "capacity_g": 280.0,
+   "torque_empty_Nm": {
+    "J2": 0.339,
+    "J3": 0.191,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 110,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    65.9,
+    -112.1,
+    -43.8
+   ],
+   "capacity_g": 267.0,
+   "torque_empty_Nm": {
+    "J2": 0.357,
+    "J3": 0.195,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 115,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    63.8,
+    -108.7,
+    -45.1
+   ],
+   "capacity_g": 255.0,
+   "torque_empty_Nm": {
+    "J2": 0.375,
+    "J3": 0.2,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 120,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    61.6,
+    -105.2,
+    -46.5
+   ],
+   "capacity_g": 242.0,
+   "torque_empty_Nm": {
+    "J2": 0.393,
+    "J3": 0.204,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 125,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    59.5,
+    -101.6,
+    -47.9
+   ],
+   "capacity_g": 218.0,
+   "torque_empty_Nm": {
+    "J2": 0.411,
+    "J3": 0.209,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 130,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    57.3,
+    -97.9,
+    -49.4
+   ],
+   "capacity_g": 195.0,
+   "torque_empty_Nm": {
+    "J2": 0.429,
+    "J3": 0.214,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 135,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    55.1,
+    -94.0,
+    -51.0
+   ],
+   "capacity_g": 175.0,
+   "torque_empty_Nm": {
+    "J2": 0.447,
+    "J3": 0.219,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 140,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    52.8,
+    -90.1,
+    -52.7
+   ],
+   "capacity_g": 156.0,
+   "torque_empty_Nm": {
+    "J2": 0.465,
+    "J3": 0.224,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 145,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    50.5,
+    -86.0,
+    -54.5
+   ],
+   "capacity_g": 138.0,
+   "torque_empty_Nm": {
+    "J2": 0.483,
+    "J3": 0.229,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 150,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    48.1,
+    -81.8,
+    -56.4
+   ],
+   "capacity_g": 121.0,
+   "torque_empty_Nm": {
+    "J2": 0.5,
+    "J3": 0.234,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 155,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    45.7,
+    -77.3,
+    -58.4
+   ],
+   "capacity_g": 106.0,
+   "torque_empty_Nm": {
+    "J2": 0.518,
+    "J3": 0.239,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 160,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    43.1,
+    -72.6,
+    -60.5
+   ],
+   "capacity_g": 91.0,
+   "torque_empty_Nm": {
+    "J2": 0.536,
+    "J3": 0.244,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 165,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    40.5,
+    -67.7,
+    -62.8
+   ],
+   "capacity_g": 77.0,
+   "torque_empty_Nm": {
+    "J2": 0.553,
+    "J3": 0.249,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 170,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    37.6,
+    -62.4,
+    -65.2
+   ],
+   "capacity_g": 64.0,
+   "torque_empty_Nm": {
+    "J2": 0.571,
+    "J3": 0.255,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 175,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    34.6,
+    -56.7,
+    -67.9
+   ],
+   "capacity_g": 52.0,
+   "torque_empty_Nm": {
+    "J2": 0.589,
+    "J3": 0.26,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 180,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    31.2,
+    -50.3,
+    -70.9
+   ],
+   "capacity_g": 41.0,
+   "torque_empty_Nm": {
+    "J2": 0.607,
+    "J3": 0.265,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 185,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    27.5,
+    -43.2,
+    -74.3
+   ],
+   "capacity_g": 30.0,
+   "torque_empty_Nm": {
+    "J2": 0.625,
+    "J3": 0.27,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 190,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    23.0,
+    -34.6,
+    -78.4
+   ],
+   "capacity_g": 19.0,
+   "torque_empty_Nm": {
+    "J2": 0.643,
+    "J3": 0.274,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 195,
+   "z": 12.5,
+   "reachable": true,
+   "q": [
+    17.2,
+    -23.1,
+    -84.0
+   ],
+   "capacity_g": 9.0,
+   "torque_empty_Nm": {
+    "J2": 0.661,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 200,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 205,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 210,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 215,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 220,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 225,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 230,
+   "z": 12.5,
+   "reachable": false
+  },
+  {
+   "r": 90,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    86.9,
+    -119.1,
+    -57.8
+   ],
+   "capacity_g": 168.0,
+   "torque_empty_Nm": {
+    "J2": 0.257,
+    "J3": 0.238,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 95,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    84.2,
+    -116.1,
+    -58.1
+   ],
+   "capacity_g": 166.0,
+   "torque_empty_Nm": {
+    "J2": 0.277,
+    "J3": 0.238,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 100,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    81.5,
+    -113.0,
+    -58.5
+   ],
+   "capacity_g": 165.0,
+   "torque_empty_Nm": {
+    "J2": 0.297,
+    "J3": 0.239,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 105,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    78.9,
+    -109.9,
+    -59.0
+   ],
+   "capacity_g": 162.0,
+   "torque_empty_Nm": {
+    "J2": 0.316,
+    "J3": 0.241,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 110,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    76.3,
+    -106.6,
+    -59.6
+   ],
+   "capacity_g": 159.0,
+   "torque_empty_Nm": {
+    "J2": 0.336,
+    "J3": 0.242,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 115,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    73.7,
+    -103.3,
+    -60.4
+   ],
+   "capacity_g": 156.0,
+   "torque_empty_Nm": {
+    "J2": 0.355,
+    "J3": 0.244,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 120,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    71.2,
+    -99.9,
+    -61.3
+   ],
+   "capacity_g": 152.0,
+   "torque_empty_Nm": {
+    "J2": 0.374,
+    "J3": 0.246,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 125,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    68.6,
+    -96.3,
+    -62.3
+   ],
+   "capacity_g": 148.0,
+   "torque_empty_Nm": {
+    "J2": 0.393,
+    "J3": 0.248,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 130,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    66.1,
+    -92.7,
+    -63.4
+   ],
+   "capacity_g": 144.0,
+   "torque_empty_Nm": {
+    "J2": 0.412,
+    "J3": 0.251,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 135,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    63.5,
+    -88.9,
+    -64.6
+   ],
+   "capacity_g": 139.0,
+   "torque_empty_Nm": {
+    "J2": 0.431,
+    "J3": 0.253,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 140,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    60.9,
+    -84.9,
+    -66.0
+   ],
+   "capacity_g": 135.0,
+   "torque_empty_Nm": {
+    "J2": 0.45,
+    "J3": 0.256,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 145,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    58.2,
+    -80.8,
+    -67.4
+   ],
+   "capacity_g": 130.0,
+   "torque_empty_Nm": {
+    "J2": 0.468,
+    "J3": 0.259,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 150,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    55.5,
+    -76.5,
+    -69.0
+   ],
+   "capacity_g": 126.0,
+   "torque_empty_Nm": {
+    "J2": 0.487,
+    "J3": 0.262,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 155,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    52.7,
+    -72.0,
+    -70.8
+   ],
+   "capacity_g": 113.0,
+   "torque_empty_Nm": {
+    "J2": 0.506,
+    "J3": 0.265,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 160,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    49.8,
+    -67.1,
+    -72.7
+   ],
+   "capacity_g": 98.0,
+   "torque_empty_Nm": {
+    "J2": 0.525,
+    "J3": 0.267,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 165,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    46.8,
+    -62.0,
+    -74.8
+   ],
+   "capacity_g": 83.0,
+   "torque_empty_Nm": {
+    "J2": 0.544,
+    "J3": 0.27,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 170,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    43.5,
+    -56.4,
+    -77.1
+   ],
+   "capacity_g": 69.0,
+   "torque_empty_Nm": {
+    "J2": 0.563,
+    "J3": 0.273,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 175,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    40.0,
+    -50.2,
+    -79.8
+   ],
+   "capacity_g": 56.0,
+   "torque_empty_Nm": {
+    "J2": 0.582,
+    "J3": 0.276,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 180,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    36.1,
+    -43.2,
+    -82.9
+   ],
+   "capacity_g": 44.0,
+   "torque_empty_Nm": {
+    "J2": 0.601,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 185,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    31.6,
+    -34.9,
+    -86.7
+   ],
+   "capacity_g": 32.0,
+   "torque_empty_Nm": {
+    "J2": 0.62,
+    "J3": 0.279,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 190,
+   "z": 40.0,
+   "reachable": true,
+   "q": [
+    25.8,
+    -24.0,
+    -91.8
+   ],
+   "capacity_g": 20.0,
+   "torque_empty_Nm": {
+    "J2": 0.64,
+    "J3": 0.28,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 195,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 200,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 205,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 210,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 215,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 220,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 225,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 230,
+   "z": 40.0,
+   "reachable": false
+  },
+  {
+   "r": 90,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    95.3,
+    -102.7,
+    -82.5
+   ],
+   "capacity_g": 102.0,
+   "torque_empty_Nm": {
+    "J2": 0.239,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 95,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    92.4,
+    -100.0,
+    -82.3
+   ],
+   "capacity_g": 102.0,
+   "torque_empty_Nm": {
+    "J2": 0.259,
+    "J3": 0.277,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 100,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    89.5,
+    -97.2,
+    -82.3
+   ],
+   "capacity_g": 102.0,
+   "torque_empty_Nm": {
+    "J2": 0.279,
+    "J3": 0.277,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 105,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    86.6,
+    -94.2,
+    -82.4
+   ],
+   "capacity_g": 102.0,
+   "torque_empty_Nm": {
+    "J2": 0.299,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 110,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    83.8,
+    -91.1,
+    -82.6
+   ],
+   "capacity_g": 102.0,
+   "torque_empty_Nm": {
+    "J2": 0.319,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 115,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    80.9,
+    -87.9,
+    -83.0
+   ],
+   "capacity_g": 102.0,
+   "torque_empty_Nm": {
+    "J2": 0.339,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 120,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    78.1,
+    -84.5,
+    -83.5
+   ],
+   "capacity_g": 101.0,
+   "torque_empty_Nm": {
+    "J2": 0.359,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 125,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    75.2,
+    -81.0,
+    -84.2
+   ],
+   "capacity_g": 101.0,
+   "torque_empty_Nm": {
+    "J2": 0.379,
+    "J3": 0.279,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 130,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    72.3,
+    -77.3,
+    -85.0
+   ],
+   "capacity_g": 100.0,
+   "torque_empty_Nm": {
+    "J2": 0.399,
+    "J3": 0.279,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 135,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    69.4,
+    -73.4,
+    -86.0
+   ],
+   "capacity_g": 100.0,
+   "torque_empty_Nm": {
+    "J2": 0.419,
+    "J3": 0.279,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 140,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    66.3,
+    -69.2,
+    -87.1
+   ],
+   "capacity_g": 99.0,
+   "torque_empty_Nm": {
+    "J2": 0.439,
+    "J3": 0.28,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 145,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    63.2,
+    -64.8,
+    -88.5
+   ],
+   "capacity_g": 99.0,
+   "torque_empty_Nm": {
+    "J2": 0.459,
+    "J3": 0.28,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 150,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    60.0,
+    -60.0,
+    -90.0
+   ],
+   "capacity_g": 99.0,
+   "torque_empty_Nm": {
+    "J2": 0.479,
+    "J3": 0.28,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 155,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    56.6,
+    -54.8,
+    -91.8
+   ],
+   "capacity_g": 99.0,
+   "torque_empty_Nm": {
+    "J2": 0.499,
+    "J3": 0.28,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 160,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    53.0,
+    -49.1,
+    -93.9
+   ],
+   "capacity_g": 100.0,
+   "torque_empty_Nm": {
+    "J2": 0.52,
+    "J3": 0.279,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 165,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    49.0,
+    -42.6,
+    -96.4
+   ],
+   "capacity_g": 85.0,
+   "torque_empty_Nm": {
+    "J2": 0.54,
+    "J3": 0.278,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 170,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    44.5,
+    -34.9,
+    -99.5
+   ],
+   "capacity_g": 70.0,
+   "torque_empty_Nm": {
+    "J2": 0.561,
+    "J3": 0.276,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 175,
+   "z": 80.0,
+   "reachable": true,
+   "q": [
+    38.8,
+    -25.0,
+    -103.8
+   ],
+   "capacity_g": 55.0,
+   "torque_empty_Nm": {
+    "J2": 0.584,
+    "J3": 0.272,
+    "J4": 0.007
+   }
+  },
+  {
+   "r": 180,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 185,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 190,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 195,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 200,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 205,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 210,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 215,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 220,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 225,
+   "z": 80.0,
+   "reachable": false
+  },
+  {
+   "r": 230,
+   "z": 80.0,
+   "reachable": false
+  }
+ ],
+ "stretched": {
+  "q": [
+   10,
+   -10,
+   0
+  ],
+  "capacity_g": -30.0,
+  "torque_empty_Nm": {
+   "J2": 0.771,
+   "J3": 0.376,
+   "J4": 0.103
+  }
+ },
+ "work_zone": {
+  "r_min": 120,
+  "r_max": 190,
+  "z": [
+   12.5,
+   80.0
+  ],
+  "tool": "pointing down",
+  "min_capacity_g": 19.0,
+  "rated_payload_g": 15,
+  "cubes": 3
+ },
+ "reach_table_mm": [
+  90,
+  195
+ ],
+ "tipping": {
+  "total_mass_g": 948.0,
+  "cog_x_mm_reaching_190": 70.5,
+  "edge_mm": 75.0,
+  "margin_mm": 4.5,
+  "stable": true,
+  "note": "arm reaching 190 mm over a side edge with the rated payload, base not screwed down"
+ },
+ "gear_J2": {
+  "Ft_stall_N": 87.1,
+  "lewis_stress_stall_MPa": 25.0,
+  "stress_at_50pct_MPa": 12.5,
+  "pla_flexural_MPa": 80,
+  "pla_fatigue_est_MPa": 20,
+  "sf_static": 3.2,
+  "sf_fatigue_50pct": 1.6
+ },
+ "gripper": {
+  "pad_force_N_at_50pct": 7.3,
+  "hold_N_mu03": 4.4,
+  "max_opening_tips_mm": 56.4,
+  "max_opening_root_mm": 42.4,
+  "cube_mm": 25.0,
+  "cube_finger_deg": 16.3,
+  "cube_grip_pct": 43.0,
+  "note": "pads parallel on a 25 mm cube at cube_grip_pct; closed, the pad tips meet"
+ }
+}
